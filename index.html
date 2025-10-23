@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>نموذج مشاركة فكرة مشروع - منصة المشاريع</title>
+</head>
+
+<body>
+    <div class="content">
+        <div class="title">
+            <h1>شاركنا بفكرة مشروعك</h1>
+        </div>
+        <form class="checkout-form" id="checkout-form" action="https://formsubmit.co/omniamaharem500600@gmail.com"
+            method="POST">
+            <label for="name">اسمك:</label>
+            <input class="input-field" type="text" name="name" id="name" placeholder="اكتب اسمك كاملاً..." required>
+
+            <label for="teamName">اسم الفريق (إن وجد):</label>
+            <input class="input-field" type="text" name="teamName" id="teamName" placeholder="اكتب اسم الفريق...">
+
+            <label for="projectName">اسم المشروع المقترح:</label>
+            <input class="input-field" type="text" name="projectName" id="projectName"
+                placeholder="اسم المشروع المقترح..." required>
+
+            <label for="idea">فكرة المشروع وتفاصيلها:</label>
+            <textarea class="input-field textarea-field" name="idea" id="idea" rows="5"
+                placeholder="كتب كل تفاصيل ومعلومات الفكرة المقترحة..." required></textarea>
+
+            <label for="projectLink">رابط المشروع (إن وُجد):</label>
+            <input class="input-field" type="url" name="projectLink" id="projectLink"
+                placeholder="رابط الموقع، التطبيق، أو نموذج العمل (اختياري)">
+
+            <label for="file">أرفق ملفات داعمة صورة، فيديو، مستند (إن وُجد):</label>
+            <input class="file-input" type="file" name="file" id="file" accept="image/*,video/*,application/pdf">
+
+            <hr class="divider">
+
+            <button class="submit-button" type="submit">
+                إرسال الاقتراح
+            </button>
+        </form>
+    </div>
+</body>
+
+</html>
